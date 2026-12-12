@@ -31,9 +31,4 @@ failure patterns on low-contrast lesions.
 - CALICO Fall '26 (UC Berkeley): Bronze Brick (163rd of 486 teams) and Silver Brick (16th of 107 teams in
   Pakistan).
 
-## Interests
-
-Medical image analysis, evaluation that holds up (data leakage, class imbalance), and AI systems that keep
-a person in the loop.
-
 [Website](https://areeba-khaliq.github.io) · [LinkedIn](https://www.linkedin.com/in/areeba-khaliq/)
